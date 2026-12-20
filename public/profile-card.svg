@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Sri Vishnu, computer science undergraduate">
+  <rect width="600" height="800" fill="#f2f2f0"/>
+  <rect x="22" y="22" width="556" height="756" fill="none" stroke="#0a0a0a" stroke-width="2"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#0a0a0a">
+    <text x="46" y="74" font-size="15" letter-spacing="3.5">SRI VISHNU</text>
+    <text x="554" y="74" font-size="15" letter-spacing="3.5" text-anchor="end">2026</text>
+  </g>
+  <line x1="46" y1="98" x2="554" y2="98" stroke="#0a0a0a" stroke-width="1.5"/>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="128" letter-spacing="-5" fill="#0a0a0a">
+    <text x="42" y="386">SRI</text>
+    <text x="42" y="512">VISHNU</text>
+  </g>
+
+  <line x1="46" y1="574" x2="554" y2="574" stroke="#0a0a0a" stroke-width="1.5"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#0a0a0a">
+    <text x="46" y="628" font-size="16" letter-spacing="4">COMPUTER SCIENCE</text>
+    <text x="46" y="654" font-size="16" letter-spacing="4">UNDERGRADUATE</text>
+  </g>
+
+  <g fill="#0a0a0a">
+    <circle cx="424" cy="612" r="3.5"/><circle cx="448" cy="612" r="3.5"/><circle cx="472" cy="612" r="3.5"/><circle cx="496" cy="612" r="3.5"/><circle cx="520" cy="612" r="3.5"/><circle cx="544" cy="612" r="3.5"/>
+    <circle cx="424" cy="636" r="3.5"/><circle cx="448" cy="636" r="3.5"/><circle cx="472" cy="636" r="3.5"/><circle cx="496" cy="636" r="3.5"/><circle cx="520" cy="636" r="3.5"/><circle cx="544" cy="636" r="3.5"/>
+    <circle cx="424" cy="660" r="3.5"/><circle cx="448" cy="660" r="3.5"/><circle cx="472" cy="660" r="3.5"/><circle cx="496" cy="660" r="3.5"/><circle cx="520" cy="660" r="3.5"/><circle cx="544" cy="660" r="3.5"/>
+    <circle cx="424" cy="684" r="3.5"/><circle cx="448" cy="684" r="3.5"/><circle cx="472" cy="684" r="3.5"/><circle cx="496" cy="684" r="3.5"/><circle cx="520" cy="684" r="3.5"/><circle cx="544" cy="684" r="3.5"/>
+    <circle cx="424" cy="708" r="3.5"/><circle cx="448" cy="708" r="3.5"/><circle cx="472" cy="708" r="3.5"/><circle cx="496" cy="708" r="3.5"/><circle cx="520" cy="708" r="3.5"/><circle cx="544" cy="708" r="3.5"/>
+  </g>
+
+  <rect x="482" y="732" width="72" height="12" fill="#0a0a0a"/>
+</svg>
