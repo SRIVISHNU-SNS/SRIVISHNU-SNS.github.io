@@ -185,6 +185,7 @@ function PaperEditor({ paper, onCancel, onSaved, onDirtyChange }: PaperEditorPro
   const [date, setDate] = useState(paper?.date ?? todayISO());
   const [abstract, setAbstract] = useState(paper?.abstract ?? '');
   const [pdfUrl, setPdfUrl] = useState(paper?.pdfUrl ?? '');
+  const [localPdfName, setLocalPdfName] = useState('');
   const [published, setPublished] = useState(paper?.published ?? false);
 
   const [saving, setSaving] = useState(false);
@@ -225,6 +226,7 @@ function PaperEditor({ paper, onCancel, onSaved, onDirtyChange }: PaperEditorPro
       const result = await api.uploadPdf(file);
       cleanupUploadedPdf(pdfUrl, savedPdfUrl);
       setPdfUrl(result.url);
+      setLocalPdfName(result.name);
     } catch (uploadError) {
       setError(uploadError instanceof Error ? uploadError.message : 'Upload failed.');
     } finally {
@@ -235,6 +237,7 @@ function PaperEditor({ paper, onCancel, onSaved, onDirtyChange }: PaperEditorPro
   function removePdf() {
     cleanupUploadedPdf(pdfUrl, savedPdfUrl);
     setPdfUrl('');
+    setLocalPdfName('');
   }
 
   function closeEditor() {
@@ -301,9 +304,8 @@ function PaperEditor({ paper, onCancel, onSaved, onDirtyChange }: PaperEditorPro
     }
   }
 
-  const uploadedName = UPLOADED_PDF.test(pdfUrl)
-    ? pdfUrl.split('/').pop() ?? 'PDF'
-    : '';
+  const storedPdfName = UPLOADED_PDF.test(pdfUrl) ? pdfUrl.split('/').pop() ?? 'PDF' : '';
+  const uploadedName = storedPdfName ? localPdfName || storedPdfName : '';
 
   return (
     <div className="post-editor">
@@ -409,7 +411,10 @@ function PaperEditor({ paper, onCancel, onSaved, onDirtyChange }: PaperEditorPro
                 placeholder="https://... or upload a PDF"
                 value={pdfUrl}
                 maxLength={500}
-                onChange={(event) => setPdfUrl(event.target.value)}
+                onChange={(event) => {
+                  setPdfUrl(event.target.value);
+                  setLocalPdfName('');
+                }}
               />
               <span className="field-hint">
                 Keep the uploaded link, or paste a direct https:// link to a PDF hosted

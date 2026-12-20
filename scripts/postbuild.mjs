@@ -18,7 +18,6 @@ const CSP = [
   "connect-src 'self' https://api.github.com",
   "base-uri 'self'",
   "form-action 'self'",
-  "frame-ancestors 'none'",
 ].join('; ');
 
 const CSP_META = `<meta http-equiv="Content-Security-Policy" content="${CSP}" />`;

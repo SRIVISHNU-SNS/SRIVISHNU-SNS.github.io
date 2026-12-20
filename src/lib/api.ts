@@ -92,6 +92,7 @@ async function github<T>(path: string, options: GitHubOptions = {}): Promise<T> 
   const init: RequestInit = {
     method: options.method ?? 'GET',
     headers,
+    cache: 'no-store',
   };
   if (options.body !== undefined) {
     headers['Content-Type'] = 'application/json';
